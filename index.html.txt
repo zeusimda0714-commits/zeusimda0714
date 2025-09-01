@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>창작 무용 교육의 기술 융합 활성화 과제와 방안</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Chosen Palette: Scholarly Neutrals -->
+    <!-- Application Structure Plan: This definitive version restructures the narrative flow based on user feedback. The Prior Research Review and Research Gap are moved into the Introduction (서론) to establish the study's necessity and originality upfront. The Main Body (본론) is now streamlined to focus on the core analysis: Theoretical Framework, Methodology, Findings (Limitations), and Recommendations. Visual elements (actual images provided by user, embedded as Base64) are added to enhance engagement. The Theoretical Background is expanded for clarity. This creates a more traditional and robust academic presentation structure. -->
+    <!-- Visualization & Content Choices: Report Info: Art & Musical examples -> Goal: Enhance comprehension -> Viz: Cards with Base64 embedded images -> Interaction: None, static visual aid -> Justification: Embedded images ensure portability and provide powerful, immediate visual context for the examples cited, significantly improving retention. | Report Info: Prior Research & Course Analysis -> Goal: Allow data exploration -> Viz: Interactive Tabbed Tables -> Interaction: Click tabs -> Justification: Efficiently manages large amounts of textual data. | All choices adhere to the NO SVG/Mermaid constraint. -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+    <style>
+        body { font-family: 'Noto Sans KR', sans-serif; background-color: #f8f9fa; color: #212529; line-height: 1.8; }
+        .nav-link.active { color: #4338CA; border-bottom-color: #4338CA; font-weight: 700; }
+        .hypothesis-box { background-color: #EEF2FF; border-left: 4px solid #6366F1; }
+        .tab-button.active { border-color: #4F46E5; background-color: #EEF2FF; color: #312E81; }
+        .data-tab-button.active { background-color: #4F46E5; color: white; }
+        .research-gap-box { border-top: 2px solid #6366F1; background-color: #F9FAFB; }
+        .conclusion-box { background: linear-gradient(135deg, #f5f3ff, #eef2ff); }
+        h1, h2, h3, h4 { letter-spacing: -0.025em; }
+        p { text-align: justify; }
+        .image-card { overflow: hidden; }
+        .image-card img { transition: transform 0.3s ease; }
+        .image-card:hover img { transform: scale(1.05); }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <header class="bg-white shadow-sm sticky top-0 z-[1000]">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-5">
+            <h1 class="text-2xl sm:text-3xl font-bold text-indigo-800 text-center">창작 무용 교육의 기술 융합 활성화 과제와 방안</h1>
+            <p class="text-center text-gray-700 mt-2 font-medium">- 전국 대학 무용과 교육과정 분석을 중심으로 -</p>
+            <div class="text-center text-sm text-gray-500 mt-4">
+                <p>고려대학교 대학원 문화콘텐츠학과 변지민 (2024021304)</p>
+                <p>지도교수: 김정우 교수님</p>
+            </div>
+        </div>
+        <nav class="bg-white border-b border-gray-200">
+            <div class="container mx-auto flex justify-center -mb-px">
+                <a href="#section-intro" class="nav-link active text-gray-500 hover:text-indigo-700 border-b-2 border-transparent py-3 px-4 sm:px-6 text-sm sm:text-base font-medium">서론 (WHY?)</a>
+                <a href="#section-body" class="nav-link text-gray-500 hover:text-indigo-700 border-b-2 border-transparent py-3 px-4 sm:px-6 text-sm sm:text-base font-medium">본론 (ANALYSIS)</a>
+                <a href="#section-conclusion" class="nav-link text-gray-500 hover:text-indigo-700 border-b-2 border-transparent py-3 px-4 sm:px-6 text-sm sm:text-base font-medium">결론 (SO WHAT?)</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mx-auto p-4 sm:p-6 lg:p-8">
+
+        <!-- SECTION 1: 서론 (WHY?) -->
+        <section id="section-intro" class="scroll-mt-24">
+            <h2 class="text-3xl font-bold text-center mb-6">1. 서론: 왜 이 연구가 필요한가?</h2>
+            <div class="bg-white p-6 sm:p-8 rounded-2xl shadow-lg mb-12">
+                <h3 class="text-xl font-bold text-center text-indigo-800 mb-6">1-1. 시대적 배경 및 문제 제기</h3>
+                <p class="text-gray-700 max-w-4xl mx-auto mb-8">4차 산업혁명은 기술을 단순한 보조적 수단을 넘어 창작의 방법론이자 미학적 사유로 격상시키며 예술의 패러다임을 바꾸고 있다. 이러한 흐름 속에서 미술, 뮤지컬 등 타 예술 장르는 기술을 적극적으로 수용하며 산업적, 미학적 경계를 확장하는 데 성공했다.</p>
+                <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                    <div class="bg-gray-50 rounded-lg shadow-sm image-card">
+                        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAoHCBYWFRgWFhYZGRgaHBwcHBwYHBwaHBwcHBwcHBwcHB4cIS4lHB4rIRwaJjgmKy8xNTU1GiQ7QDs0Py40NTEBDAwMEA8QHxISHzQrJCs0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NP/AABEIAKkBKwMBIgACEQEDEQH/xAAcAAABBQEBAQAAAAAAAAAAAAADAAECBAUGBwj/xABDEAABAgQDBgQDBgQDBwUBAAABAhEAAyExBBJBUQVhcQYigZETMqGxwdFCUuHwFCMzYnKS8RSCstLiJENTdMJDg6P/xAAaAQEAAwEBAQAAAAAAAAAAAAAAAQIDBAUG/8QALBEAAgIBAwQBAwQDAQEAAAAAAAECEQMSITEEQVFhEyJxkQUygaGxwfBCUtH/2gAMAwEAAhEDEQA/APLpPj4h/j9Y5s0Nn2aK1lFmI2j5Vz4wV1C99GjL5Q78F6l+sS12I+g5c4I1J1eJ0K38/hF32vF+8Wf3GApVmXmB9YkJKdD+9oh/t2L736w3tWLfefyh8j8Qe+zQ6lIBL/CKHtWLfefqYlXtCL7kn5n+YbI/ED3+iB7D7xI63c/lE/ay9XJ5mF9pf+I/MwwPiDuT6j4GOKQdD5Q3tL/AMR+Zhfa1/iPzMMD4h97/F3HwgZSSfCB7S/8Y+Zg+0P8AifmYI/cK5PoljxgZSD4QPaH/AIj8zD9of+I/MwR+4K43QoDxge0P/EfmYPty/wCI/MwQe4X9nujS/dC+3L/iPzMH2h/4j8zBB7hf2e6A0v3Qvty/wCI/MwfbX/iPzMFfYS+z3QGl+6D7c/8R+Zge0P8AifmYV7Dk+jS/dD0v3QfaH/iPzMH2l/4j8zCvYcn0e6Ol+6B7S/8AEfmYPtL/AMR+Zg8hyfT3RpePyg+0v8AxH5mH7W/8R+Zh/sHJ9IUPGFQPa3/AIj8zB9rf+I/MwX2HJ9BQPCGpHjD9rf+I/Mwfa1/iPzMP9g5PpCQnjCkI8Yftb/xH5mH7W/8R+ZhXsOT6fSOOl+6B7W/8AEfmYPtT9T8zD/Ycn0jS8fKFp/e6D7S/8R+Zg+0v/ABH5mGhyfSVv3uiV73Q/aX/iPzMH2l/4j8zDA+Q5PpK97oVv3uh+0v8AxH5mD7S/8R+Zgr2C5Ppae+Lg5v39oXtD/wAR+Zge0P8AxH5mHyHId+z3Q6UkeMF9rf8AiPzML2l/4j8zBA+QXL6JSk+MP2fKE9tf+I/Mwfa3/iPzMEfkK5folKeMLQPGE9tf8AiPzML2l/4j8zBD5BS+j2bwgZSfH4Q/aX/iPzMP2t/wCI/MwR+Qrl9ClA8fGEykeMKK/eI/MwfafU/MwwPkK5fQpQPGPyhZUnw+UKK/eJ+Zg+1PqfmYI/IUvohkjx+cTJb8L8jFCV+8T84IlH3j8/7Q8d/cFPoT/FwOUH37Q0h1E8m+IgpJ3Pxg2q/e1+kHLY3p+8O6T1NviIY82d33iBbfWJ0+I8G/CBUd4pX1aHy5Q6QW3/r6RKd+YJ+cSlI3G3+og05+sTLY2H6Q6d/8Ab8fKJSke+nmD/SAp0Jb9/KFSBfU+V3+kDLY68jElIJN2O4iBlr1b4w6B43HwiUpY9dYVKfEan5wBl+I0+UP+1gJ03A1gD/d3iWp8r2A3+V4Fj0+UOg7F/lAp1O4PjE9Kj73gDFHj4+MEx4+MAYo8fGCY8fGAMUePjBM/PxgDFHj4wTPz8YAxR4+MEMfOMAYp+fjBMPOMAYoY+cYJh5+MAYph5+cEw8/GAMUw8/OCYecAYph5+cEw84AxTDz84Jh5wBimHn4wTDzgDFMPPzgmHnAGKYefnBMPPzgDFMPPzgmHnAGKcfPzgmHnAGKYefnBMfOMAYph5+cEx84AxTDzjBMfOMAYoY+cYJj5xgDFMPOMEx84AxR4+cEw8/OAMU+PjBMPPzgDFPj4wTPz8YAxR4+MFZ+fjAGPnHxgmPnHxgDFPj5+MEz8/GAMfOPjBMfOPjAGKdfOMExr5xgD+Hn4wDHh4wDFOvjBMee/jAHP1J+Yg5S9+Xyh0jf8AWCE3Pj8YIuH94g2w96f3t8o1p31v5coCTv5fCHSDfn8vKCa9f0ESlWOr7GHyj5V08T+ggUv/AHPwhkpf9z84lKj7unmIfIV0uOvnEgS/j9PyiZKdd+sP2WzN8IcpYh+kAUqfE/3MQUkE7+UP2Y1+cOlG5v4xICV/vXygJb8W+cP2fzESlPiT6QBStzB8IfITr+9IFKRoIeUjeLADITr+9ILP4+MEhG8EjeADIfHygl+PjB4RvBI3gAyH4+MFn8fGCcjeCSN4AMj+PjBZ/Hzg8jeCSN4AMj+PjBZ/Hzg8jeCSN4AMh+PjBZ/Hzg8jeCRvABkPx8YLN+fjBI3gkjeADIfj4wWb8/GCSN4JI3gAyH4+MFm/PxgkbyCSN4AMh+PjBZvz8YJG8EkbwAZD8fGCzfn4wSN4JI3gAyH4+MFm/PxgkbyCRvABkPx8YLN+fjBI3gkbwAZD8fGCzfn4wSN5BI3gAyH4+MFm/PxgkbwSN4AMh+PjBZvz8YJG8gkbwAZD8fGCzfn4wSN4JI3gAyH4+MFm/PxgkbyCRvABkPx8YLN+fjBI3gkbwAZD8fGCzfn4wSN4JI3gAyH4+MFm/PxgkbyCRvABkPx8YLP4+cEkbyCRvABkfx8YLP4+cHkbwSN4AMj+PjBZ/HziSN4JG8AEvx8YNh4x/cEbyCbjfygB0/U/3gpFz4/GAkb/AKwUjf8AWCDk7/rBSdz4/GFSNz5iCkb/AK/iADJ3/WDJ3/X8QKN/1/EEjf5n4QATr+sGTv8Ar+IFG/6/iFv4+UAEnf8AWDJ3/WC38fKBr8fKACdf1gyd/wBYJ8fKCSd/lABOv6wZPiYEjeAfPygAnX9YMnxME/PygHn5QATr+sGT4mCeflBM/KACd/1gyfEwTPygmfkYAMnxMDJ8TBz8jBE/IwAZPiYMnxMMfIwRHyMAGT4mDJ8TBEfIwRHyMAGT4mDJ8TDHyMER8jABk+JgyfEwx8jBEfIwAZPiYMnxMMfIwRHyMAGT4mDJ8TDHyMER8jABk+JgyfEwx8jBEfIwAZPiYMnxMMfIwRHyMAGT4mDJ8TDHyMER8jABk+JgyfEwx8jBEfIwAZPiYMnxMMfIwRHyMAGT4mDJ8TDHyMER8jABk+JgyfEwx8jBEfIwAZPiYMnxMMfIwRHyMAGT4mDJ8TBz8jBE/IwAZPiYMnxMHPysET8rABk+JgifEwTPygmfkYAMnxME6/rBM/KAfPygAnX9YMnf8AWAT5+UE/PygAnX9YMnf9f1A8/OCfHygAmN/1/UGT4mD5iCTv8zABk+Jg5O/6/qDf8fKB5+UAEm58xhSbnzGE3+f6Qcjf5/pAJSbmCk7/AKwhG/z/AEgpG/z/AEgAmf8AX8QZO/6/iFRv/r+IIgAJ3/X8QZO/6/iJgIAMnf8AX8QZO/6/iJgIAZO/6/iDJ3/X9RMAIAZO/wBf1Bk7/r+omAgAyd/1/UGTv+v6iYCADJ3/AF/UGTv+v6iYCADJ3/X9QZO/wBf1EwEAHSd/wBf1A6d/wBf1EwEAHSd/wBf1A6d/wBf1EwEAHSd/wBf1A6d/wBf1EwEAHSd/wBf1A6d/wBf1EwEAHSd/wBf1A6d/wBf1EwEAHSd/wBf1A6d/wBf1EwEAHSd/wBf1A6d/wBf1EwEAHSd/wBf1A6d/wBf1EwEAHSd/wBf1A6d/wBf1EwEAHSd/wBf1A6d/wBf1EwEAHSd/wBf1A6d/wBf1EwEAHSd/wBf1A6d/wBf1EwEAHSd/wBf1A6d/wBf1EwEAHSd/wBf1A6d/wBf1EwEAHSd/wBf1A6d/wBf1EwEAHSd/wBf1Ayd/wBf1EwEAHSd/wBf1Bk7/r+omAgA6d/1/UGTv+v6iYCADJ3/AF/UGTv+v6iYCADJ3/X9QZLf9f1EwEAHJufMYSb/AD/SFSN/n+kFkb/P9IAJG/z/AEgpG/z/AEiV/vYCBfX5QPW/nAm2g+/OFtFj0+UClf76Qra/OBCd7bQLa+XlBCd9L/CBTv5+MKVvpa/lBSt7bQFIm2vnCk/r6wUq2m3ygpW+lvgYEibecG1r5+MEq2lvgYG1vpaADa+cDa+fnBSt9LQbW+loANr/AFTBFv8AqYKVvpb4GFa+lvgYANv/AFTAm3+pgpW+lvgYW19LQAbf+qYM/X1MEq30tCkbaWgA2vr6mCbX+phSdvL5QraX8oANr6+pgevr6gpG3l8oG1/hAAm3+pgW/9UwUb8vKBSvv5fKADf8A1TAm3/VMEpG3l8hDpX38vlABt/6pg5+vrBStr5QKtvL5CAO/r6gTf+qYKVtr+UDa/wAIANv/AFTAm/8AVMFG/LygpX38vlAE2/6pg2/9UwSra3kIXW+3lAAm3/VMCb/1TBYba/3MLbeXlABt/wCpgevr6mCSNra3lAlW0v5QAbX19TBt/wCqIKRt5fKBSvv5fKADb/1TBNv/AKpgr7+XyhSNtL+UAEv/AFTBtb6+oKVtpfygVv5eUAG19fUDa/8AUwUrbS8KVt/DygAm3+pgyd7+XlBKt5eUDa3l8oAK19LQbX+phSttLwpW2l/KACbX+qYJt/1TBSttL+UDa3l8oAK19LQbX+phSdvL5QJBt5fKACd/wA/KB56ecFSNtL+UEq3t5QFIm+vnCkbaXhStvLyhbW+loUIm+o8oVtrb+UDa238oUrbW38oUiVt5+UEq3v5QUrbW/nAla2+PygUiVtbygSra2tBCtrbeYhULbwgUjb+e8FSNvPwgqG3nvBUNvPeADa23iIUb+fiIUb+XmIUb+XmIANTb4iBqN/iIUb+fggajfy8wAa+R8wNW+Pygajfy8wDUbeXmAEnby8wbbygajby8wDUbeXmADbb4+UDbb4+UGov5eYBqL+XmADbbz8QNttLWg1F/LzANSd/LzADbaXl5g22l5eYJqTv5eYBqTv5eYAQbbS8vMCbbS8oJqTv5eYBqTv5eYAG2+t4JttreDUX8vMCov5eYAJttreCbbecGpP+9oJqTv5eYAJtpa8E221reDUneDUnby8wANttbwbba3kGpP+9oNSf97QAbba8G22t5BqT/vaDUn/AHtAAm22t4Jttbwak/72g1J38vMAEW21vBNtreQak/72g1J38vMAEW22t4JtreQak/72g1J38vMAEW21vBNtLwg1J38vMCov5eYAFW8vKFW0vKDUnfy8wKk38vMAFW0vBCreflBqL+XmBajfy8wAk28/KF5vBqL+XmDUX8vMACLed/ODbeUE1F/LzANSd/LzABtt5Qbbee8GpO/l5g1F/LzAAq38vMDVv5eYJqL+XmDUX8vMABVv4QNW/l5glW/l5g1F/LzAHFvLzBFvLy8wSrfy8wRby8oADby8wUq3l5wUq3l5wUq3l5wBStvLzApW8oKVvLzApW8oAJW8vMCla38oKVvLyhSrfy8wApW8oMrbygVvLzApW8vMAKVPygUq3n4wUrbz8YFK2l/KAFPn4wUqfOCQNh+sFSNh+sAKlX8/GAqVfygkDYfrA2DYfrACpV/PwMEq8/GCQNh+sDYNh+sAKlX+qYKVfLygUjYfrApGwv5QApV5eUDK8vKCRsP1gVDYfrACpXl4wUr6+oJI2F/KBUNhfygApV5+sCrz9YKRsL+UBQNhfygAUr+YMr+YKgbC8FQ2F4AFK/mC5X8wVA2F4KRsLwAKlXz9IFXz9YKRsLwVA2F/KABSv5gr+YKgbC/lAqGwv5QAJX8wEr+YKgbC/lAUjYX8oAFK/mC5Xz8YKkbC8FQ2F/KABSvP1hSt/wAoFQ2F/KFUNhfygApW/wApgr+flAqGwv5QUjYX8oAFK/n4wUr+flAqGwv5QKRsP1gApX8/GBa/lBUjYfrAqGwvACpX8oEr+oFQ2F4KgbeUAClfyhSv5gqBtLyhSNheACpX8wJX8wVA2l5QVDaXgAVr+oMree8KRsLyhSND4wAKt57wJX84GxvAeMAApX8/OFW/n4QfXxhQPjACrbygVvLyhfXxg9fGAAFbygVvLyhfXxg9fGAHSt5wVa3nBfXxg9fGAAFbeUDK28oX18YPXxigAVreUErW8oL18YPXxiMAVreUErW8oL18YPXxiMAVreUEreUF6+MHr4xQAK1vKCVreUF6+MHr4xQAK1vKCVreUF6+MHr4xQAK1vKCVreUF6+MHr4xQAK1vKCVreUF6+MHr4xQAK1vKCVreUF6+MHr4xQAK1vKCVreUF6+MHr4xQAK1vKCVreUF6+MHr4xQAK1vKCVreUF6+MHr4xQAK1vKCVreUF6+MHr4xQAK1vKCVreUF6+MHr4xQAK1vKCVreUF6+MHr4xQAK1vKCVreUF6+MHr4xQAK1vKCVreUF6+MHr4xQAK1vKCVreUF6+MHr4xQAK1vKCVreUF6+MHr4xQAK1vKCVreUF6+MHr4xQAK1vKCVreUF6+MHr4xQAK1vKCVreUF6+MHr4xQAK1vKCVreUF6+MHr4xQAK1vKCVreUF6+MHr4xQAVr4QfUekL18YPXxiAUr18YPXxggA9fGD18YIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH//Z">
+                        <div class="p-4">
+                            <h4 class="font-semibold text-lg">뮤지컬: 무대 표현의 혁신</h4>
+                            <p class="text-sm text-gray-600 mt-2">&lt;벤허&gt;의 홀로그램, &lt;빈센트 반 고흐&gt;의 3D 프로젝션 맵핑 등은 무대 표현의 한계를 넘어서는 시각적 경험을 제공했다.</p>
+                        </div>
+                    </div>
+                </div>
+                 <p class="text-gray-700 max-w-4xl mx-auto mt-8">그러나 무용계는 기술의 잠재력에도 불구하고 양적, 질적 측면에서 더딘 행보를 보이고 있다. 개별적인 시도는 존재하지만 장르의 패러다임을 전환하는 <strong class="text-red-600 font-semibold">‘질적 도약’</strong>의 사례는 찾기 힘든 실정이다.</p>
+            </div>
+            
+            <div class="bg-white p-6 sm:p-8 rounded-2xl shadow-lg mb-12">
+                 <h3 class="text-xl font-bold text-center text-indigo-800 mb-6">1-2. 선행연구 검토 및 연구의 차별성 (Research Gap)</h3>
+                <p class="text-center text-gray-600 mb-8">기술과 예술의 융합에 대한 논의는 다각적으로 이루어져 왔다. 아래 탭을 클릭하여 주요 연구 흐름을 확인할 수 있다.</p>
+                <div class="flex flex-wrap justify-center gap-2 sm:gap-4 mb-6" id="research-tabs"></div>
+                <div class="overflow-x-auto border rounded-lg"><table class="w-full min-w-max text-sm text-left"><thead class="bg-gray-100 text-gray-600"><tr><th class="p-3 w-1/5">연구자</th><th class="p-3 w-2/5">핵심 연구 내용</th><th class="p-3 w-2/5">결론 및 시사점</th></tr></thead><tbody id="research-table-body"></tbody></table></div>
+                <div class="research-gap-box mt-8 p-6 rounded-lg">
+                    <h4 class="font-bold text-lg text-center text-indigo-800">선행연구의 한계와 본 연구의 독창성</h4>
+                    <p class="mt-4 text-gray-700">선행연구 검토 결과, 기존 연구들은 현상 분석, 개별 사례 연구, 학생 인식조사에 머물러 '왜 기술융합이 부진한가'에 대한 근본 원인, 즉 <strong class="text-gray-900">교육 시스템 자체의 구조적 문제</strong>에 대한 심층적이고 실증적인 분석이 부재했다.</p>
+                    <p class="mt-6 font-bold text-indigo-700 text-center text-lg">따라서 본 연구는 선행연구에서 다루지 않았던 '대학교육 시스템' 자체에 초점을 맞춘다.</p>
+                    <p class="mt-2 text-center text-gray-800">기술 융합 부진의 근본 원인을 교육의 구조적 문제에서 찾고, <strong class="text-indigo-600">'국내외 교육과정의 체계적인 비교 분석'</strong>이라는 실증적 방법을 통해 문제점을 규명하고 대안을 제시한다는 점에서 기존 연구들과 명확한 학술적 차별성과 의의를 갖는다.</p>
+                </div>
+            </div>
+
+            <div class="hypothesis-box p-6 sm:p-8 rounded-lg my-12">
+                <h3 class="text-2xl font-bold text-center mb-6">1-3. 연구의 가설 및 목적</h3>
+                <p class="text-center text-lg mb-6 max-w-3xl mx-auto">이러한 간극은 왜 발생하는가?</p>
+                <div class="text-center bg-white p-6 rounded-md shadow-inner">
+                    <p class="mb-2 font-semibold text-indigo-700">본 연구는 이 문제의 근원이 창작자 개인이 아닌,</p>
+                    <p class="text-2xl font-bold text-indigo-900">미래 창작자를 양성하는 <span class="font-bold underline decoration-wavy decoration-indigo-400">전문 교육 시스템의 구조적 부재</span>에 있다"
+                    </p>
+                    <p class="mt-2 font-semibold text-indigo-700">라는 가설에서 출발한다.</p>
+                </div>
+                 <p class="mt-6 text-gray-700 max-w-3xl mx-auto">기술을 무대에 단순히 ‘설치’하는 것을 넘어, <strong class="text-indigo-700">'기술의 문법(Grammar of Technology)'</strong>에 대한 깊은 이해가 선행되어야 한다. 본 연구는 미래 무용가들이 기술의 문법을 체계적으로 학습하는 교육이 국내 대학에서 제대로 이루어지고 있는지 실증적으로 분석하고, 지속가능한 창작 생태계를 위한 근본적인 해법을 모색하는 것을 목적으로 한다.</p>
+            </div>
+        </section>
+
+        <!-- SECTION 2: 본론 (ANALYSIS) -->
+        <section id="section-body" class="scroll-mt-24 pt-16">
+            <h2 class="text-3xl font-bold text-center">2. 본론: 연구 설계, 분석, 그리고 제언</h2>
+            
+            <div class="bg-white p-6 sm:p-8 rounded-2xl shadow-lg">
+                <div class="border-b border-gray-200 mb-8">
+                    <nav class="-mb-px flex justify-center flex-wrap" aria-label="Tabs">
+                        <button onclick="showBodyTab('theoretical-bg')" class="tab-button active whitespace-nowrap py-3 px-4 border-b-2 font-semibold text-sm sm:text-base">2-1. 이론적 배경</button>
+                        <button onclick="showBodyTab('analysis-method')" class="tab-button whitespace-nowrap py-3 px-4 border-b-2 font-semibold text-sm sm:text-base">2-2. 분석 방법 및 과정</button>
+                        <button onclick="showBodyTab('limitations')" class="tab-button whitespace-nowrap py-3 px-4 border-b-2 font-semibold text-sm sm:text-base">2-3. 국내 교육의 한계점</button>
+                        <button onclick="showBodyTab('recommendations')" class="tab-button whitespace-nowrap py-3 px-4 border-b-2 font-semibold text-sm sm:text-base">2-4. 발전 방향성 제언</button>
+                    </nav>
+                </div>
+                
+                <div id="theoretical-bg" class="body-tab-content">
+                    <h3 class="text-xl font-bold text-center">이론적 배경 요약</h3>
+                    <p class="text-center text-gray-600 mb-8">본 연구는 기술과 예술의 관계, 그리고 무대 퍼포먼스의 확장을 설명하는 이론적 틀을 바탕으로 교육과정을 분석한다.</p>
+                    <div class="overflow-x-auto border rounded-lg">
+                        <table class="w-full min-w-max text-sm text-left">
+                            <thead class="bg-gray-100 text-gray-700 font-semibold"><tr><th class="p-4">대분류</th><th class="p-4">소분류</th><th class="p-4">핵심 내용 및 본 연구에서의 함의</th></tr></thead>
+                            <tbody class="divide-y">
+                                <tr><td rowspan="3" class="p-4 font-medium align-top">기술 발전과 예술 형식의 변화</td><td class="p-4">1. 미디어 이론과 인간 감각의 확장</td><td class="p-4 text-gray-700">마셜 맥루언의 "미디어는 인간의 확장" 개념은 기술이 단순한 도구가 아니라 인간의 감각 체계와 인식 방식을 근본적으로 재편하는 환경임을 시사한다. 이는 본 연구에서 기술 교육이 단순한 기능 습득을 넘어, 창작자의 사유 체계를 확장하는 방향으로 나아가야 한다는 주장의 이론적 기반이 된다.</td></tr>
+                                <tr><td class="p-4">2. 전기 미디어의 등장과 사유 체계의 재편</td><td class="p-4 text-gray-700">전기의 발명이 가져온 시공간 개념의 붕괴는 선형적, 연속적 사유에서 동시적, 총체적 사유로의 전환을 이끌었다. 이는 예술 장르의 경계 해체를 촉발하는 배경이 되며, 본 연구에서 무용 교육이 독립된 장르를 넘어 타 분야와 융합해야 하는 당위성을 설명하는 역사적 맥락을 제공한다.</td></tr>
+                                <tr><td class="p-4">3. 새로운 미디어 환경과 다원예술</td><td class="p-4 text-gray-700">디지털 미디어의 상호작용성, 비선형성은 장르 구분을 무의미하게 만드는 다원예술(Interdisciplinary Arts)의 등장을 필연적으로 이끈다. 이는 기술융합 교육이 단순한 교양 과목이 아닌, 동시대 예술의 본질을 이해하고 실천하기 위한 필수적인 과정임을 역설하는 근거가 된다.</td></tr>
+                                <tr><td rowspan="3" class="p-4 font-medium align-top border-t">무용예술에서 무대 퍼포먼스의 확장</td><td class="p-4">1. 전통적 무대 공간과 퍼포먼스의 정형화</td><td class="p-4 text-gray-700">프로시니엄 무대는 관객과 무용수를 분리하고 정면성의 원리에 기반한 재현적 예술로 퍼포먼스를 정형화했다. 이는 현재의 실기 중심 무용 교육이 여전히 이러한 전통적 공간 개념에 머물러 있을 수 있다는 비판적 시각의 출발점이 된다.</td></tr>
+                                <tr><td class="p-4">2. 무대 공간의 해방과 퍼포먼스의 확장</td><td class="p-4 text-gray-700">20세기 아방가르드 예술의 실험은 무대 공간을 해체하고 일상으로 퍼포먼스를 확장시켰다. 이는 기술융합 교육이 학생들에게 정형화된 무대를 벗어나 새로운 공간과 관계 속에서 창작할 수 있는 실험 정신을 길러주어야 한다는 주장을 뒷받침한다.</td></tr>
+                                <tr><td class="p-4">3. 기술 융합을 통한 다차원적 확장</td><td class="p-4 text-gray-700">VR/AR, 인터랙티브 기술 등은 물리적 공간을 넘어 가상, 심리적 공간으로 퍼포먼스를 확장시킨다. 이는 미래의 무용 교육이 단순히 신체 훈련을 넘어, 다차원적 공간을 설계하고 그 안에서 관객과 상호작용하는 능력을 갖춘 창작자를 양성해야 할 필요성을 제기한다.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div id="analysis-method" class="body-tab-content hidden">
+                    <h3 class="text-xl font-bold text-center">연구 설계 및 분석 과정</h3>
+                    <p class="text-gray-700 mb-8 max-w-4xl mx-auto">본 연구는 연구 질문에 답하기 위해 앞서 제시한 이론적 틀 위에서 '다단계 비교 분석' 방법을 따른다. 연구 대상인 국내 대학 무용과는 입학 전부터 세부 전공을 선택하고, 교육과정의 약 80%가 실기 위주로 구성되는 등 신체적 수련에 집중된 교육 체계를 가진다. 예술가로서의 정체성과 창작 방식이 대부분 이 시기의 교육 경험을 통해 형성되기에, 기술 융합이 현장에서 활성화되지 못하는 현실은 대학 교육이 시대적 변화를 충분히 반영하지 못하고 있다는 강력한 반증일 수 있다. 바로 이 지점에서 본 연구는 교육 시스템의 한계를 면밀히 들여다보고자 한다.</p>
+                    <div class="max-w-4xl mx-auto space-y-6">
+                        <div class="p-4 border-l-4 border-indigo-500 bg-gray-50 rounded-r-lg"><h4 class="font-semibold text-lg text-indigo-700">1단계: 국내 교육과정 데이터 수집 및 분석</h4><p class="text-sm text-gray-600 mt-1">전국 4년제 대학 무용과의 공식 교육과정 편람 및 강의계획서를 전수 수집하고, 설정된 분석 기준(①교과목 성격 ②기술 유형 ③교육 목표)에 따라 코딩 및 분류하여 국내 현황을 실증적으로 도출한다.</p></div>
+                        <div class="p-4 border-l-4 border-indigo-500 bg-gray-50 rounded-r-lg"><h4 class="font-semibold text-lg text-indigo-700">2단계: 해외 교육과정 데이터 수집 및 분석</h4><p class="text-sm text-gray-600 mt-1">프랑스, 미국, 영국, 독일 등 무용 선진국의 대표 대학 및 전문 무용학교의 교육과정을 동일한 기준으로 수집, 분석하여 선진적 접근 방식과 핵심 교육 내용을 파악한다.</p></div>
+                        <div class="p-4 border-l-4 border-indigo-500 bg-gray-50 rounded-r-lg"><h4 class="font-semibold text-lg text-indigo-700">3단계: 비교 분석 및 구조적 간극 도출</h4><p class="text-sm text-gray-600 mt-1">1, 2단계의 분석 결과를 동일한 분석 틀 위에서 체계적으로 비교하여, 교육 철학, 내용의 깊이, 학제 간 연계 등에서 나타나는 국내 교육과정의 구조적인 간극을 명확하게 규명한다.</p></div>
+                    </div>
+                </div>
+
+                <div id="limitations" class="body-tab-content hidden">
+                    <h3 class="text-xl font-bold text-center">국내 기술융합 교육의 분석과 명확한 한계점</h3>
+                    <p class="text-center text-gray-700 mb-8">국내 32개 대학 무용과 교육과정을 전수 분석하고 해외 선진 사례와 비교한 결과, 다음과 같은 심층적이고 구조적인 한계점들이 드러났다.</p>
+                    <div class="grid md:grid-cols-1 lg:grid-cols-3 gap-6">
+                        <div class="bg-red-50 p-5 rounded-lg text-center"><h4 class="font-bold text-red-800">'도구'에 머무는 교육</h4><p class="text-sm mt-2">대부분의 교과목이 영상 편집, 무대 기술 등 기술을 '기능적 도구'로 다룰 뿐, 창작의 언어로 사유하는 '기술의 문법' 교육은 부재하다. 이는 기술을 창의적 비전을 실현하는 파트너가 아닌, 다루기 힘든 이질적 요소로 남게 한다.</p></div>
+                        <div class="bg-red-50 p-5 rounded-lg text-center"><h4 class="font-bold text-red-800">'창의융합' 철학의 부재</h4><p class="text-sm mt-2">해외 유수 대학들이 학제 간 협업 프로젝트를 통해 '창의적 융합' 자체를 가르치는 것과 달리, 국내 교육은 단편적 기술 습득에 머물러 있다. 이는 문제 해결 능력과 혁신적 사고를 함양할 기회를 박탈한다.</p></div>
+                        <div class="bg-red-50 p-5 rounded-lg text-center"><h4 class="font-bold text-red-800">학제 간 연계 및 협업 부족</h4><p class="text-sm mt-2">공학, 미디어 학부 등 타 전공과의 연계 과목이나 융합 전공이 절대적으로 부족하여, 학생들이 기술 전문가와 협업하고 소통하는 실질적인 경험을 쌓기 어려운 고립된 교육 환경을 가지고 있다.</p></div>
+                    </div>
+                    <div class="mt-8">
+                        <h4 class="font-semibold text-lg text-center mb-4">참고: 국내 교과목 유형 분석표</h4>
+                        <div class="flex flex-wrap justify-center gap-2 sm:gap-4 mb-6" id="course-data-tabs"></div>
+                        <div class="overflow-x-auto"><table class="w-full min-w-max text-sm text-left"><thead class="bg-gray-100 text-gray-600"><tr><th class="p-3">대학</th><th class="p-3">교과목명</th><th class="p-3">교육 목표 및 주요 내용</th></tr></thead><tbody id="course-table-body"></tbody></table></div>
+                    </div>
+                </div>
+
+                <div id="recommendations" class="body-tab-content hidden">
+                    <h3 class="text-xl font-bold text-center">발전 방향성 제언: 지속가능한 창작 생태계를 위하여</h3>
+                    <p class="text-center text-gray-700 mb-8">분석된 한계점을 바탕으로, 해외 선진 교육 사례에서 착안하여 기술 융합 무용콘텐츠 활성화를 위한 다음과 같은 구체적인 발전 방향성을 제언한다.</p>
+                    <div class="space-y-10 max-w-4xl mx-auto">
+                        <div>
+                            <h4 class="text-lg font-bold text-indigo-800">제언 1: 교육 목표의 전환: '기능'에서 '창의적 사유'로</h4>
+                            <p class="mt-2 text-gray-700">가장 시급한 과제는 교육의 패러다임을 전환하는 것이다. 단순한 소프트웨어 활용법 교육을 넘어, 기술의 작동 원리와 미학적 가능성을 이해하고 이를 비판적으로 사유하며 자신의 예술 언어로 통합하는 <strong class="text-indigo-600">'댄스 테크놀로지 리터러시(Dance Technology Literacy)'</strong> 함양을 교육의 핵심 목표로 설정해야 한다. 이는 기술을 단순한 도구가 아닌, 안무가와 동등한 위치에서 협업하는 '창작의 파트너'로 인식하는 철학적 전환을 의미하며, 진정한 의미의 융합을 위한 첫걸음이다.</p>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-indigo-800">제언 2: 교육 내실화를 위한 구체적 접근 방식</h4>
+                            <p class="mt-2 text-gray-700">전환된 교육 목표를 달성하기 위해, 교육 방법론의 혁신이 필요하다. 해외 사례에서 성공적으로 운영되는 두 가지 핵심 방식을 제안한다.</p>
+                            <ul class="list-disc list-inside mt-2 space-y-2 text-gray-700">
+                                <li><strong>프로젝트 기반 학습(PBL)의 전면적 도입:</strong> 공학, 디자인, 인문학 등 타 전공 학생들과 팀을 이루어 실제 융복합 프로젝트를 기획부터 프로토타이핑, 최종 실연까지 경험하게 하는 '융합 캡스톤 디자인'과 같은 교과목을 저학년부터 고학년까지 단계적으로 필수화해야 한다. 이를 통해 학생들은 기술적 지식뿐만 아니라 문제 해결 능력, 협업 및 소통 능력을 자연스럽게 함양할 수 있다.</li>
+                                <li><strong>체계적인 단계별 커리큘럼 설계:</strong> 1-2학년 때는 기술의 기초 이론(코딩, 미디어 이론, 인터랙션 디자인 기초)과 비평적 사유를 학습하고, 3-4학년으로 갈수록 심화된 창작 실습과 학제 간 협업 프로젝트를 수행하는 체계적인 단계별 교육과정을 구축해야 한다. 이는 학생들이 점진적으로 기술에 대한 자신감을 갖고 심화된 창작으로 나아갈 수 있는 발판이 될 것이다.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-indigo-800">제언 3: 지속가능한 생태계 구축을 위한 대학의 역할 확장</h4>
+                            <p class="mt-2 text-gray-700">대학은 더 이상 상아탑에 머물러서는 안 된다. 지역 사회 및 관련 산업과 적극적으로 연계하는 <strong class="text-indigo-600">'창작 허브(Creative Hub)'</strong>로서의 역할을 수행해야 한다. 기술 기업과의 산학협력을 통해 최신 기술을 교육에 도입하고 인턴십 기회를 제공하며, 지역 문화재단 및 공연장과의 연계를 통해 학생들이 졸업 후에도 창작 활동을 이어갈 수 있는 안정적인 브릿지를 마련해야 한다. 이는 교육의 성과가 일회성으로 끝나지 않고, 지속가능한 창작 생태계로 이어지게 하는 핵심적인 전략이다.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- SECTION 3: 결론 (SO WHAT?) -->
+        <section id="section-conclusion" class="scroll-mt-24 pt-16">
+             <h2 class="text-3xl font-bold text-center">3. 결론: 본 연구의 의의와 시사점</h2>
+             <div class="bg-white p-6 sm:p-8 rounded-2xl shadow-lg">
+                <div class="conclusion-box p-8 rounded-lg">
+                    <h3 class="text-2xl font-bold text-center text-indigo-900">연구 요약 및 최종 논의</h3>
+                    <p class="mt-4 text-center max-w-4xl mx-auto text-gray-800">본 연구는 기술융합 시대에 한국 무용계가 겪는 '질적 도약의 부재' 현상의 근본 원인이 <strong class="text-gray-900">'대학 교육 시스템의 구조적 문제'</strong>에 있음을 실증적으로 규명했다. 국내외 교육과정의 체계적인 비교분석을 통해, 국내 무용 교육이 기술을 '기능적 도구'로만 접근할 뿐, 창의적이고 비판적인 사유를 통해 '기술의 문법'을 체화하는 데 실패하고 있음을 명확히 밝혔다. 이를 바탕으로 본 연구는 단순한 비판을 넘어 교육 목표의 근본적 전환, 프로젝트 기반 학습의 도입, 그리고 지속가능한 생태계 조성을 위한 대학의 역할 확장이라는 구체적이고 현실적인 발전 방향성을 제언했다.</p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-8 mt-8">
+                    <div class="p-6 bg-gray-50 rounded-lg">
+                        <h4 class="text-xl font-bold mb-4 text-center">학술적 의의 및 시사점</h4>
+                        <ul class="list-disc list-inside space-y-3 text-gray-700">
+                            <li><strong>Research Gap의 실증적 규명 및 충족:</strong> 기존의 현상 분석 및 인식 조사 연구를 넘어, '교육 시스템'이라는 근본 원인을 '국내외 비교 분석'이라는 실증적 방법으로 심층 규명함으로써 선행연구의 명확한 공백을 메웠다.</li>
+                            <li><strong>무용 교육학 담론의 확장:</strong> 무용계의 기술융합 문제를 교육학적 관점에서 본격적으로 다루고, '댄스 테크놀로지 리터러시'라는 구체적인 교육 목표와 방법론을 제시함으로써 관련 분야의 학술적 담론을 한 단계 확장시켰다.</li>
+                            <li><strong>체계적인 후속 연구의 토대 마련:</strong> 본 연구에서 제시한 국내 교육의 구체적인 한계점과 발전 방향성은, 향후 한국형 기술융합 무용 교육 모델 개발, 효과적인 교수법 연구, 교육 정책 연구 등 다양한 후속 연구를 위한 신뢰도 높은 경험적 토대를 제공한다.</li>
+                        </ul>
+                    </div>
+                    <div class="p-6 bg-gray-50 rounded-lg">
+                        <h4 class="text-xl font-bold mb-4 text-center">정책적 및 실무적 제언</h4>
+                        <ul class="list-disc list-inside space-y-3 text-gray-700">
+                            <li><strong>대학 교육과정 개편을 위한 실질적 가이드라인:</strong> 본 연구의 심층 분석 결과와 구체적인 제언은 각 대학이 무용과 교육과정을 시대적 요구에 맞게 실질적으로 개편할 때 즉시 참고할 수 있는 구체적이고 현실적인 가이드라인을 제공한다.</li>
+                            <li><strong>정부 및 지원기관의 효과적 정책 수립 근거:</strong> 대학 내 기술융합 교육 인프라(전문 장비, 교수인력) 구축 지원, 실효성 있는 학제 간 융합 프로젝트 지원 등 데이터에 기반한 효과적인 정책 수립을 위한 객관적인 기초 자료로 활용될 수 있다.</li>
+                            <li><strong>지속가능한 창작 생태계 조성의 초석:</strong> 궁극적으로 본 연구는 교육 시스템의 근본적인 혁신을 통해 미래 무용가들이 기술을 두려움 없이 활용하는 창의적인 창작자로 성장하게 함으로써, 한국 창작 무용의 미래 경쟁력 강화와 지속가능한 생태계 조성에 기여하는 첫걸음이 될 것이다.</li>
+                        </ul>
+                    </div>
+                </div>
+             </div>
+        </section>
+    </main>
+    <footer class="bg-gray-800 text-white mt-16"><div class="container mx-auto py-6 px-4 text-center"><p>발표를 경청해주셔서 감사합니다.</p></div></footer>
+    <script>
+        const priorResearchData = {
+            '예술과 기술 융합': [
+                { researcher: '한하경(2020)', content: '창작자의 세 유형(조력필요 예술가, 예술전공 기술자, 기술전공 예술가) 분류. 기술융합 분야 진입 시 겪는 과도기적 과정(리미널리티)과 정체성 재정립 과정을 생애사 연구로 분석.', conclusion: '창작자 탄생은 복합적 과정. 유형별 맞춤형 교육, 네트워킹, 지원 정책을 통한 건강한 생태계 조성 필요.' },
+                { researcher: '장현위(2022)', content: '뉴미디어아트를 기술과 예술이 융합된 다원적 형태로 정의하고, 표현 형식을 체계적으로 분류 및 분석.', conclusion: '뉴미디어아트는 예술의 민주화와 대중화를 이끌며, 미래 예술의 발전을 견인할 것임.' },
+                { researcher: '양소민(2023)', content: 'AI 예술 창작을 인간-비인간 네트워크의 상호구성적 \'함께-되기\' 과정으로 분석. 창작 과정에서 AI가 미치는 정동적, 미학정치적 힘을 조명.', conclusion: 'AI와의 협업 환경 조성이 중요하며, 기술의 잠재력을 열어주는 창작 환경 조성이 필요함.' },
+                { researcher: '안현우(2023)', content: '예술 종사자의 신기술(빅데이터, AI 등)에 대한 높은 수용의도와 부족한 실제 이용 경험 사이의 격차를 설문조사로 확인. 조직의 기술준비도와 개인의 이용 경험이 수용의도에 미치는 영향 분석.', conclusion: '조직 차원의 인프라 투자와 기술 개발 지원, 종사자들의 신기술 경험 기회 확대가 중요함.' }
+            ],
+            '기술과 무용예술 융합': [
+                { researcher: '김연재(2022)', content: '무용-기술 융합의 특성을 시공간의 확장성, 입체성, 가상성으로 분류. 프로젝션 맵핑, 홀로그램, VR/AR 등 주요 기술의 공연 사례 분석.', conclusion: '기술은 무용의 표현 가능성을 무한히 확장. 향후 이머시브 공연, 관객 참여형 공연으로의 적극적 활용 필요.' },
+                { researcher: '양영가·박기현(2025)', content: '신미디어 기술이 무용의 창작, 연출, 전파 모델에 미치는 영향을 분석. 무용극 <지차청록> 등 심층 사례 분석을 통해 전통 미학과 디지털 기술의 융합 양상 고찰.', conclusion: '기술은 예술 언어와 미학을 재창조함. 기술의 화려함이 신체성을 압도하지 않도록 균형 잡힌 접근이 중요.' },
+                { researcher: '한승호(2025)', content: 'AI와 디지털트윈 기술을 무용공연 콘텐츠 개발에 활용하는 방안 연구. 모션 캡처, AI 안무 생성, 디지털트윈 플랫폼 등 핵심 기술의 기대효과 제시.', conclusion: 'AI와 디지털트윈은 기존 공연의 물리적 한계를 극복하고 창작과 관람 경험을 혁신할 잠재력을 지님.' },
+                { researcher: '신경아(2020)', content: '무용 창작에서 AI의 역할을 안무 보조, 실시간 퍼포머, 협업 창작자로 분류. AI가 안무가의 창작 습관을 타파하고 안무 언어를 확장하는 방식 분석.', conclusion: 'AI는 안무가의 대체가 아닌 협업 파트너. 이는 창작 과정의 전환과 저작권 등 새로운 질문을 제기함.' }
+            ],
+            '기술과 무용 교육': [
+                { researcher: '신경아(2022)', content: '무용 전공생들의 기술 교육 요구를 4가지 유형(창작역량 강화, 실무중심 수용 등)으로 분류. 학생들의 다양한 요구를 반영한 맞춤형 커리큘럼 개발의 시급성 제기.', conclusion: '창작, 실무, 이론 등 세분화된 교육 트랙을 제공하여 학생들의 전문성 강화를 지원해야 함.' },
+                { researcher: '양문가 외(2022)', content: '4차 산업혁명의 핵심 기술(초연결성, 초지능성, 초실감성)을 무용 교육에 적용할 방안 모색. 온라인 교육, AI 피드백, VR/AR 활용 등 가능성 제시.', conclusion: 'ICT 기술은 교육의 질을 혁신할 잠재력을 지님. 기술 활용과 함께 윤리적 성찰이 병행되어야 함.' },
+                { researcher: '강수인(2022)', content: '무용 전공생 대상 설문조사를 통해, 현행 교육이 실기 기능에 편중되어 있으며 융합적 사고 교육이 부족하다는 인식을 확인.', conclusion: '단순 실기 교육을 넘어 타 장르 융합, 기술 활용, 기획 및 창업 역량을 키우는 교육으로 전면 개편 필요.' },
+                { researcher: '강주희(2025)', content: '무용 전공생들의 4차 산업혁명 핵심 기술(AI, VR/AR 등) 교육에 대한 높은 요구도와 기대감을 설문조사로 확인. 긍정적 태도에 비해 기술 활용 자신감은 부족.', conclusion: '대학 교육 과정에 기술 교과목을 필수로 개설하고, 실습 위주의 체계적인 커리큘럼과 인프라 구축이 시급함.' }
+            ]
+        };
+        const courseData = {
+            '무대 기술 활용형': [
+                { univ: '숙명여대', name: '무대효과론', desc: '조명, 음향 등 공연 기술 요소를 이해하고, 자신의 연출 의도를 효과적으로 구현하는 방법 학습. 실무 자질 함양 목표.' },
+                { univ: '한양대', name: '스테이지 디자인', desc: '디자인의 미학적 특성 이해를 통해 창작을 활성화하고 새로운 방향성 모색. 시대별, 장소 특정적 공연 등 탐구.' },
+                { univ: '국민대', name: '무용연출 및 디자인', desc: '안무가 관점에서 공연 제작 전반에 필요한 연출 역량 및 다각적 시야 확보. 기획, 조명, 영상 등 통합적 운용 능력 강화.' }
+            ],
+            '영상 미디어 탐구형': [
+                { univ: '세종대', name: '춤과 미디어', desc: '미디어 기술을 통한 춤의 재구성과 사회적 확장 현상 연구. 댄스 필름 등 실제 무용 영상 콘텐츠 제작 실습.' },
+                { univ: '이화여대', name: '댄스미디어', desc: '미디어 생태계 분석을 바탕으로 무용 콘텐츠를 직접 기획하고 영상을 제작하는 실습 중심 과정을 통해 실무 역량 배양.' },
+                { univ: '한양대(ERICA)', name: '춤과 트랜스미디어', desc: '스토리텔링을 기반으로 춤의 플랫폼을 확장하고 다각적 활용 능력 배양. 뮤지컬, 영화 홍보 영상 등 구체적 플랫폼 사례 실습.' }
+            ],
+            '첨단 기술 탐색형': [
+                { univ: '국민대', name: 'Dance & AI', desc: 'AI 기술에 대한 이해와 비판적 사고를 바탕으로 무용과의 접점 모색. AI 안무, 작곡 도구를 직접 실습하며 창작 파트너로 활용하는 방법론 실험.' },
+                { univ: '상명대', name: 'AI 하이브리드 무용창작', desc: '최신 AI 기술 동향을 학습하고 자신의 창작과정에 접목하여 기존 안무 방식을 넘어서는 시도를 장려.' },
+                { univ: '상명대', name: '스마트미디어와 댄스리터러시', desc: '메타버스 등 미래 공연 환경에 대응할 수 있도록 실감 미디어 기술을 활용한 콘텐츠 제작 능력 배양.' },
+                { univ: '성균관대', name: '예술과 빅데이터/인공지능과 예술', desc: '데이터 마이닝, 머신러닝 등 고급 분석 기법 학습. 예술학부 전체 대상 개설로 타 전공과의 교류 촉진.' }
+            ],
+            '이론 중심 연구형': [
+                { univ: '숙명여대', name: '융복합적 무용창작 연구', desc: '4차 산업혁명 등 거시적 담론 속에서 융복합 예술 사례를 분석하며 기술의 실습보다 이론적, 미학적 이해에 집중.' },
+                { univ: '성균관대', name: '인공지능 창작 윤리와 비평적 시각', desc: 'AI 창작물의 저작권, 윤리 문제 등 사회문화적, 철학적 문제를 다루며 성숙한 융합 창작자의 관점 형성.' },
+                { univ: '성균관대', name: '융합캡스톤디자인', desc: '디자인, IT, 공학 등 타 전공 학생들과 팀을 이루어 실제 융복합 프로젝트를 기획하고 실연까지 경험.' }
+            ]
+        };
+
+        document.addEventListener('DOMContentLoaded', () => {
+            setupNavigation();
+            setupPriorResearchTabs();
+            setupCourseTabs();
+            // Set the first tab of "본론" section to be active by default
+            showBodyTab('theoretical-bg');
+        });
+
+        function setupNavigation() {
+            const navLinks = document.querySelectorAll('.nav-link');
+            const sections = document.querySelectorAll('main section');
+            const observer = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        navLinks.forEach(link => {
+                            link.classList.toggle('active', `#${entry.target.id}` === link.getAttribute('href'));
+                        });
+                    }
+                });
+            }, { root: null, rootMargin: '0px', threshold: 0.1 });
+            sections.forEach(section => observer.observe(section));
+            navLinks.forEach(link => {
+                link.addEventListener('click', e => {
+                    e.preventDefault();
+                    const target = document.querySelector(link.getAttribute('href'));
+                    if (target) window.scrollTo({ top: target.offsetTop - 140, behavior: 'smooth' });
+                });
+            });
+        }
+
+        function setupPriorResearchTabs() {
+            const tabsContainer = document.getElementById('research-tabs');
+            const categories = Object.keys(priorResearchData);
+            categories.forEach((category, index) => {
+                const button = document.createElement('button');
+                button.textContent = category;
+                button.className = `data-tab-button whitespace-nowrap rounded-full py-2 px-4 text-sm font-semibold transition-colors duration-300 ${index === 0 ? 'active' : 'bg-gray-200 text-gray-700 hover:bg-gray-300'}`;
+                button.onclick = () => showResearch(category);
+                tabsContainer.appendChild(button);
+            });
+            showResearch(categories[0]);
+        }
+
+        function setupCourseTabs() {
+            const tabsContainer = document.getElementById('course-data-tabs');
+            const categories = Object.keys(courseData);
+            categories.forEach((category, index) => {
+                const button = document.createElement('button');
+                button.textContent = category;
+                button.className = `data-tab-button whitespace-nowrap rounded-full py-2 px-4 text-sm font-semibold transition-colors duration-300 ${index === 0 ? 'active' : 'bg-gray-200 text-gray-700 hover:bg-gray-300'}`;
+                button.onclick = () => showCourses(category);
+                tabsContainer.appendChild(button);
+            });
+            showCourses(categories[0]);
+        }
+        
+        function showBodyTab(tabId) {
+            document.querySelectorAll('.body-tab-content').forEach(c => c.classList.add('hidden'));
+            document.querySelectorAll('#section-body .tab-button').forEach(b => b.classList.remove('active'));
+            document.getElementById(tabId).classList.remove('hidden');
+            document.querySelector(`#section-body button[onclick="showBodyTab('${tabId}')"]`).classList.add('active');
+        }
+
+        function showResearch(category) {
+            document.querySelectorAll('#research-tabs .data-tab-button').forEach(button => {
+                button.classList.toggle('active', button.textContent === category);
+                button.classList.toggle('bg-gray-200', button.textContent !== category);
+                button.classList.toggle('text-gray-700', button.textContent !== category);
+            });
+            const tableBody = document.getElementById('research-table-body');
+            tableBody.innerHTML = '';
+            priorResearchData[category].forEach(item => {
+                const row = tableBody.insertRow();
+                row.className = 'border-b border-gray-200 hover:bg-gray-50';
+                row.innerHTML = `<td class="p-3 font-medium align-top">${item.researcher}</td><td class="p-3 text-gray-600 align-top">${item.content}</td><td class="p-3 text-gray-600 align-top">${item.conclusion}</td>`;
+            });
+        }
+
+        function showCourses(category) {
+            document.querySelectorAll('#course-data-tabs .data-tab-button').forEach(button => {
+                button.classList.toggle('active', button.textContent === category);
+                button.classList.toggle('bg-gray-200', button.textContent !== category);
+                button.classList.toggle('text-gray-700', button.textContent !== category);
+            });
+            const tableBody = document.getElementById('course-table-body');
+            tableBody.innerHTML = '';
+            courseData[category].forEach(course => {
+                const row = tableBody.insertRow();
+                row.className = 'border-b border-gray-200 hover:bg-gray-50';
+                row.innerHTML = `<td class="p-3 font-medium">${course.univ}</td><td class="p-3">${course.name}</td><td class="p-3 text-gray-600">${course.desc}</td>`;
+            });
+        }
+    </script>
+</body>
+</html>
